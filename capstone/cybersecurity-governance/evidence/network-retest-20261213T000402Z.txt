@@ -1,0 +1,45 @@
+Prediction: web connects to both DB addresses. The temporary pod can reach web but cannot connect to either DB address.
+{
+  "ingress": [
+    {
+      "from": [
+        {
+          "podSelector": {
+            "matchLabels": {
+              "app": "web"
+            }
+          }
+        },
+        {
+          "podSelector": {
+            "matchLabels": {
+              "app": "db-exporter"
+            }
+          }
+        }
+      ],
+      "ports": [
+        {
+          "port": 5432,
+          "protocol": "TCP"
+        }
+      ]
+    }
+  ],
+  "podSelector": {
+    "matchLabels": {
+      "app": "db"
+    }
+  },
+  "policyTypes": [
+    "Ingress"
+  ]
+}
+pod/audit-test-46660 created
+pod/audit-test-46660 condition met
+Temporary pod to web: CONNECTED
+10.43.199.54:5432 web=CONNECTED temporary=REFUSED
+Review required. A refusal alone cannot identify the cause.
+10.42.0.65:5432 web=CONNECTED temporary=REFUSED
+Review required. A refusal alone cannot identify the cause.
+pod "audit-test-46660" deleted from default namespace

@@ -1,0 +1,20 @@
+=== RBAC SECURITY TESTS ===
+Sat Dec 12 11:53:39 PM UTC 2026
+Testing: system:serviceaccount:default:default
+delete pods | Expected: no
+no
+create deployments | Expected: no
+no
+delete secrets | Expected: no
+no
+create rolebindings | Expected: no
+no
+Testing: system:serviceaccount:monitoring:prometheus-server
+delete pods | Expected: no
+no
+create deployments | Expected: no
+no
+delete secrets | Expected: no
+no
+create rolebindings | Expected: no
+no

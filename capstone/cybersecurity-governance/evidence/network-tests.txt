@@ -1,0 +1,11 @@
+Expected: Web connects successfully
+Expected: Both unauthorized connections time out
+pod/network-test-10219 created
+pod/network-test-10219 condition met
+Testing database: 10.43.199.54
+Authorized web: CONNECTED
+INCONCLUSIVE: [Errno 111] Connection refused
+Testing database: 10.42.0.65
+Authorized web: CONNECTED
+INCONCLUSIVE: [Errno 111] Connection refused
+pod "network-test-10219" deleted from default namespace
