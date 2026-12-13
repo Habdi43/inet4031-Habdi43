@@ -1,0 +1,22 @@
+Sat Dec 12 11:15:57 PM UTC 2026
+NAME                 STATUS   ROLES           AGE   VERSION
+k3d-myapp-agent-0    Ready    <none>          75d   v1.35.5+k3s1
+k3d-myapp-server-0   Ready    control-plane   75d   v1.35.5+k3s1
+NAME                           READY   STATUS    RESTARTS      AGE
+db-64d7f5967-h2gxn             1/1     Running   2 (11m ago)   27d
+db-exporter-66557675f9-5rrqs   1/1     Running   3 (11m ago)   33d
+web-54fb74f749-4pwdt           1/1     Running   5 (11m ago)   27d
+NAME                                             READY   STATUS    RESTARTS       AGE
+prometheus-kube-state-metrics-798fb7d7b8-t4kk5   1/1     Running   21 (11m ago)   55d
+prometheus-prometheus-node-exporter-5lgsl        1/1     Running   32 (11m ago)   55d
+prometheus-prometheus-node-exporter-ldtjk        1/1     Running   31 (11m ago)   55d
+prometheus-server-54c89dbbb-dc8wp                2/2     Running   10 (11m ago)   48d
+NAME         POD-SELECTOR   AGE
+db-clients   app=db         33d
+NAME      AGE
+default   75d
+NAME          TYPE        CLUSTER-IP     EXTERNAL-IP   PORT(S)    AGE
+db            ClusterIP   10.43.199.54   <none>        5432/TCP   62d
+db-exporter   ClusterIP   10.43.3.71     <none>        9187/TCP   33d
+kubernetes    ClusterIP   10.43.0.1      <none>        443/TCP    75d
+web           ClusterIP   10.43.188.65   <none>        8080/TCP   62d

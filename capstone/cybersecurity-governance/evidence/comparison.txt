@@ -1,0 +1,3 @@
+Before HIGH + CRITICAL 57 (CRITICAL 0)
+After HIGH + CRITICAL 56 (CRITICAL 0)
+Source: before/trivy-image.json and after/trivy-image.json

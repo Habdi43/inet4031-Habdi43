@@ -1,0 +1,22 @@
+ID,Pass criterion,Status,Evidence
+C01,Both nodes Ready,Pass,evidence/environment-checkpoint.txt
+C02,Web and database pods Ready,Pass,evidence/environment-checkpoint.txt
+C03,Health returns status ok,Pass,evidence/web-health.txt
+C04,Prometheus server 2/2 Ready,Pass,evidence/environment-checkpoint.txt
+C05,DB exporter up equals one,Pass,evidence/prometheus-health.json
+C06,Rebuilt image reduces HIGH and CRITICAL total,Pass,evidence/comparison.txt
+C07,No CRITICAL findings in v3,Pass,evidence/after/trivy-image.json
+C08,No HIGH findings in v3,Fail,evidence/after/trivy-image.json
+C09,History scan reports zero secrets,Pass,evidence/before/gitleaks.json
+C11,Trivy reports no infrastructure findings in baseline,Pass,evidence/before/trivy-config.json
+C12,Checkov baseline has zero failed checks,Fail,evidence/before/checkov.txt
+C13,No read-only root filesystem warnings in baseline,Fail,evidence/before/kube-score.txt
+C14,No ephemeral storage limit findings in baseline,Fail,evidence/before/kube-score.txt
+C15,Web identity denied all four mutations,Pass,evidence/rbac-tests.txt
+C16,Monitoring identity denied all four mutations,Pass,evidence/rbac-tests.txt
+C17,DB policy permits only web and exporter on TCP 5432,Pass,evidence/network-description.txt
+C18,Namespace wide ingress default deny present,Fail,evidence/network-policy.yaml
+C19,CycloneDX inventory includes components,Pass,evidence/after/sbom.json
+C20,Approved web pod connects to both database addresses,Pass,evidence/network-tests.txt
+C21,Unauthorized DB service test times out as predicted,Fail,evidence/network-tests.txt
+C22,Unauthorized DB pod test times out as predicted,Fail,evidence/network-tests.txt

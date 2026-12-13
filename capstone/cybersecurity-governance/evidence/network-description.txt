@@ -1,0 +1,15 @@
+Name:         db-clients
+Namespace:    default
+Created on:   2026-11-09 04:06:59 +0000 UTC
+Labels:       <none>
+Annotations:  <none>
+Spec:
+  PodSelector:     app=db
+  Allowing ingress traffic:
+    To Port: 5432/TCP
+    From:
+      PodSelector: app=web
+    From:
+      PodSelector: app=db-exporter
+  Not affecting egress traffic
+  Policy Types: Ingress
